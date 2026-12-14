@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0c0a12">
+    <meta name="color-scheme" content="dark">
+    <title>Privacy — Lure Lord: Trap Dungeon</title>
+    <meta name="description" content="Privacy notice for Lure Lord: Trap Dungeon version 1.0.0. Raids stay on the device. A leaderboard result is gameplay content the App Store label says is not linked to you.">
+    <style>
+        :root {
+            --void: #0c0a12;
+            --ink: #14111c;
+            --panel: #161228;
+            --panel-2: #1e1933;
+            --gold: #f0c14b;
+            --gold-deep: #c4891a;
+            --honey: #e8872a;
+            --purple: #b388ff;
+            --purple-deep: #7a3ad4;
+            --moss: #2f9e4f;
+            --blood: #e23b4a;
+            --bone: #f4ecd8;
+            --muted: #c4b8a4;
+            --line: rgba(240, 193, 75, 0.38);
+            --shadow: #07060c;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: "Avenir Next", "Segoe UI", sans-serif;
+            color: var(--bone);
+            background:
+                radial-gradient(420px 240px at 100% 0%, rgba(179, 136, 255, 0.16), transparent 55%),
+                radial-gradient(480px 260px at 0% 8%, rgba(240, 193, 75, 0.1), transparent 50%),
+                var(--void);
+            line-height: 1.65;
+            min-height: 100vh;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: -1;
+            opacity: 0.4;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 16px 16px;
+        }
+
+        ::selection { background: rgba(240, 193, 75, 0.45); color: var(--shadow); }
+
+        .skip {
+            position: absolute;
+            left: 12px;
+            top: -48px;
+            background: var(--gold);
+            color: var(--shadow);
+            padding: 8px 12px;
+            z-index: 30;
+            font-weight: 800;
+        }
+
+        .skip:focus { top: 12px; }
+
+        .topbar {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: rgba(12, 10, 18, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 3px solid var(--gold-deep);
+        }
+
+        .nav {
+            max-width: 1040px;
+            margin: 0 auto;
+            padding: 12px 22px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            min-width: 0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--gold);
+            font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            font-size: 0.92rem;
+        }
+
+        .brand svg { width: 42px; height: 42px; display: block; flex: 0 0 auto; image-rendering: pixelated; }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            flex-wrap: wrap;
+            gap: 12px 14px;
+            min-width: 0;
+            font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .nav-links a { color: var(--bone); text-decoration: none; }
+        .nav-links a:hover { color: var(--gold); }
+        .nav-links a[aria-current="page"] {
+            color: var(--gold);
+            border-bottom: 2px solid var(--gold);
+            padding-bottom: 2px;
+        }
+
+        .store {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--moss);
+            color: #f7fff4 !important;
+            text-decoration: none;
+            padding: 11px 14px;
+            border: 3px solid var(--shadow);
+            box-shadow: 0 4px 0 var(--shadow);
+            font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.74rem;
+            white-space: nowrap;
+        }
+
+        .store:hover { transform: translateY(1px); box-shadow: 0 3px 0 var(--shadow); }
+        .store:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--shadow); }
+
+        main { max-width: 1040px; margin: 0 auto; padding: 28px 22px 48px; }
+
+        .mast {
+            max-width: 40rem;
+            margin-bottom: 18px;
+        }
+
+        .kicker {
+            color: var(--purple);
+            font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        h1, h2 {
+            font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: clamp(1.7rem, 6.2vw, 3.3rem);
+            line-height: 1.05;
+            color: var(--gold);
+            text-shadow: 3px 3px 0 #1a1004;
+            margin-bottom: 12px;
+        }
+
+        .mast .deck { color: var(--muted); font-size: 1.05rem; }
+
+        .hud-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px;
+            list-style: none;
+            margin: 18px 0 22px;
+        }
+
+        .hud-row li {
+            background: var(--panel);
+            border: 2px solid var(--line);
+            padding: 10px 12px;
+        }
+
+        .hud-row b {
+            display: block;
+            font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+            font-size: 0.64rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--purple);
+            margin-bottom: 3px;
+        }
+
+        .hud-row span {
+            color: var(--bone);
+            font-weight: 750;
+            font-size: 0.92rem;
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: 190px 1fr;
+            gap: 22px;
+            align-items: start;
+        }
+
+        .contents {
+            position: sticky;
+            top: 78px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            padding: 12px;
+            background: var(--ink);
+            border: 2px solid rgba(244, 236, 216, 0.1);
+        }
+
+        .contents a {
+            color: var(--muted);
+            text-decoration: none;
+            font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 6px 8px;
+        }
+
+        .contents a:hover { color: var(--gold); background: rgba(240, 193, 75, 0.08); }
+
+        .slabs { display: flex; flex-direction: column; gap: 12px; }
+
+        .slab {
+            background: var(--panel);
+            border: 3px solid #2c2740;
+            padding: 18px 18px 16px;
+            box-shadow: inset 4px 0 0 var(--gold-deep);
+        }
+
+        .slab.violet { box-shadow: inset 4px 0 0 var(--purple-deep); }
+        .slab.ember { box-shadow: inset 4px 0 0 var(--honey); }
+        .slab.moss { box-shadow: inset 4px 0 0 var(--moss); }
+        .slab.blood { box-shadow: inset 4px 0 0 var(--blood); }
+
+        .slab h2 {
+            font-size: 1.02rem;
+            color: var(--gold);
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+
+        .slab p { color: var(--muted); margin-bottom: 8px; }
+        .slab p:last-child { margin-bottom: 0; }
+
+        .slab a { color: var(--gold); font-weight: 800; }
+
+        .endcap {
+            margin-top: 14px;
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            align-items: center;
+            padding: 14px 0 0;
+        }
+
+        .back {
+            color: var(--bone);
+            font-weight: 800;
+            text-decoration: none;
+            border-bottom: 2px solid var(--gold-deep);
+            padding-bottom: 2px;
+        }
+
+        .trim {
+            height: 10px;
+            background: repeating-linear-gradient(
+                90deg,
+                var(--gold) 0 12px,
+                var(--shadow) 12px 18px,
+                var(--purple-deep) 18px 24px,
+                var(--shadow) 24px 30px
+            );
+        }
+
+        footer {
+            max-width: 1040px;
+            margin: 0 auto;
+            padding: 16px 22px 32px;
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            color: rgba(244, 236, 216, 0.62);
+            font-size: 0.86rem;
+        }
+
+        footer a { color: var(--bone); text-decoration: none; font-weight: 800; }
+        footer a:hover { color: var(--gold); }
+
+        a:focus-visible, .store:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 3px;
+        }
+
+        @media (max-width: 860px) {
+            .layout { grid-template-columns: 1fr; }
+            .contents {
+                position: static;
+                flex-direction: row;
+                overflow-x: auto;
+                gap: 4px;
+            }
+            .contents a { white-space: nowrap; }
+            .hud-row { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 640px) {
+            .nav-links .quiet { display: none; }
+            .nav, main, footer { padding-left: 16px; padding-right: 16px; }
+            .nav { gap: 8px; flex-wrap: wrap; }
+            .brand { font-size: 0.72rem; gap: 6px; letter-spacing: 0.04em; }
+            .brand svg { width: 32px; height: 32px; }
+            .nav-links { gap: 8px; font-size: 0.68rem; letter-spacing: 0.04em; }
+            .nav .store { padding: 8px 8px; font-size: 0.62rem; letter-spacing: 0.04em; box-shadow: 0 3px 0 var(--shadow); }
+            h1 { font-size: 1.55rem; text-shadow: 2px 2px 0 #1a1004; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip" href="#content">Skip to content</a>
+    <div class="topbar">
+        <nav class="nav" aria-label="Primary">
+            <a class="brand" href="index.html">
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                    <rect width="32" height="32" fill="#14111c"/>
+                    <g fill="#2a2438">
+                        <rect width="14" height="6"/>
+                        <rect x="16" width="16" height="6"/>
+                        <rect y="8" width="8" height="6"/>
+                        <rect x="10" y="8" width="14" height="6"/>
+                        <rect x="26" y="8" width="6" height="6"/>
+                        <rect y="26" width="12" height="6"/>
+                        <rect x="14" y="26" width="18" height="6"/>
+                    </g>
+                    <g fill="#9b5cff">
+                        <rect x="3" y="13" width="4" height="4"/>
+                        <rect x="25" y="11" width="4" height="5"/>
+                        <rect x="5" y="21" width="3" height="4"/>
+                        <rect x="24" y="20" width="4" height="4"/>
+                    </g>
+                    <rect x="11" y="4" width="2" height="2" fill="#ffd45a"/>
+                    <rect x="15" y="3" width="2" height="3" fill="#ffd45a"/>
+                    <rect x="19" y="4" width="2" height="2" fill="#ffd45a"/>
+                    <rect x="11" y="6" width="10" height="3" fill="#f0c14b"/>
+                    <rect x="10" y="10" width="12" height="12" fill="#f0b429"/>
+                    <rect x="12" y="9" width="8" height="2" fill="#ffd45a"/>
+                    <rect x="9" y="12" width="2" height="8" fill="#d89a12"/>
+                    <rect x="21" y="12" width="2" height="8" fill="#d89a12"/>
+                    <rect x="12" y="21" width="8" height="2" fill="#c4891a"/>
+                    <rect x="12" y="14" width="8" height="4" fill="#efe6ff"/>
+                    <rect x="14" y="14" width="4" height="4" fill="#b388ff"/>
+                    <rect x="15" y="15" width="2" height="2" fill="#1a1028"/>
+                    <rect x="13" y="23" width="2" height="4" fill="#f0c14b"/>
+                    <rect x="17" y="23" width="2" height="3" fill="#ffd45a"/>
+                </svg>
+                Lure Lord
+            </a>
+            <div class="nav-links">
+                <a class="quiet" href="index.html#lure">The raid</a>
+                <a href="privacy.html" aria-current="page">Privacy</a>
+                <a class="store" href="https://apps.apple.com/us/app/lure-lord-trap-dungeon/id6846430452?uo=4" target="_blank" rel="noopener noreferrer">App Store</a>
+            </div>
+        </nav>
+    </div>
+
+    <main id="content">
+        <header class="mast">
+            <p class="kicker">Vault notice · version 1.0.0</p>
+            <h1>What the lair keeps.</h1>
+            <p class="deck">Lure Lord: Trap Dungeon is a strategy game about bait, traps, and possessing the heroes who come for your gold. This notice covers that app and the two pages in this folder. A raid can live on the device. A leaderboard result is gameplay content the App Store label says is not linked to you.</p>
+        </header>
+
+        <ul class="hud-row" aria-label="Practices described for version 1.0.0">
+            <li><b>Version</b><span>1.0.0</span></li>
+            <li><b>Notice</b><span>14 December 2026</span></li>
+            <li><b>Account</b><span>Not required</span></li>
+            <li><b>Label</b><span>Not linked to you</span></li>
+        </ul>
+
+        <div class="layout">
+            <nav class="contents" aria-label="Notice sections">
+                <a href="#publisher">Publisher</a>
+                <a href="#device">On device</a>
+                <a href="#board">Leaderboard</a>
+                <a href="#hands">Possession</a>
+                <a href="#age">Age</a>
+                <a href="#keep">Retention</a>
+                <a href="#pages">This site</a>
+                <a href="#ask">Requests</a>
+                <a href="#changes">Changes</a>
+            </nav>
+
+            <div class="slabs">
+                <section class="slab" id="publisher">
+                    <h2>The mark on the gate</h2>
+                    <p>The copyright line on the App Store listing is © LOOWZ. The seller is whoever that same listing names. This notice does not print a home address, a private email, or a personal site. It is about the game, not a person.</p>
+                    <p>Installing, updating, refunds, Apple ID, device backup, and Screen Time stay with Apple and follow Apple’s policies. The publisher does not receive your payment card from a free download.</p>
+                </section>
+
+                <section class="slab moss" id="device">
+                    <h2>A raid stored in the stone</h2>
+                    <p>On the iPhone or iPad where you installed version 1.0.0, the game can keep the round you are on, the gold counted in that run, cards you placed, walls and traps on the current map, goblin recruits, a possessed hero’s health and greed, and options you change from the Settings control on the main menu. That is so a dungeon can continue and look the way you built it.</p>
+                    <p>Opening Play Dungeon does not ask for your name, email address, contacts, photos, microphone, camera, or precise location. The store description says the game plays offline and does not need an account. There is no Lure Lord login in that description. Apple’s catalog entry for this version does not list Game Center.</p>
+                </section>
+
+                <section class="slab violet" id="board">
+                    <h2>The board, and the label beside it</h2>
+                    <p>The main menu has a Leaderboard, and the store text calls it global. A board needs a result from a run, such as gold taken, which may be sent when the device is online. Building the maze and fighting the wave are the part that plays offline. Loading or posting to the board is the part that uses a connection.</p>
+                    <p>The developer’s App Store privacy label says the app may collect data that is not linked to your identity, for app functionality. The types named there are user content: gameplay content and other user content. This notice treats a dungeon result fit for that board as gameplay content. The label says it is not tied to you, and the game does not ask for an account to pin a score to a profile.</p>
+                    <p>Other user content is on the same label, still not linked to you, still for app functionality. The store description does not describe an upload of photos, messages, contacts, or voice. This notice does not add those practices. If that line covers something you chose or entered inside the game besides the run itself, it is content the app uses to function, not a marketing profile under your name.</p>
+                    <p>The label does not list advertising data, precise location, browsing history, or identifiers linked to you. This notice does not name an ad network, an analytics firm, or a hosting company the listing does not name. If a score is sent, it may be processed where that board is hosted. No country is stated on the label, so none is invented here.</p>
+                    <p>A later build that links scores to an account, serves ads, or collects new categories needs a replacement of this page. Until then, the text is version 1.0.0. If the live App Store label and this page disagree, trust the label on the build you downloaded, and this page should be brought back in line.</p>
+                </section>
+
+                <section class="slab ember" id="hands">
+                    <h2>The coin under your thumb</h2>
+                    <p>Possession is a control in the raid. You hold a hero, drag the on-screen coin, and steer him onto spikes, fire, or honey while a greed bar on that character pushes back. Health and greed belong to the hero in the dungeon. The purple ring is his possessed state.</p>
+                    <p>That drag is touch input for the joystick. It is not a face scan, a voice recording, or a map of where you walk outside the game. Version 1.0.0 is not described as storing the path of your finger as a biometric identifier.</p>
+                </section>
+
+                <section class="slab blood" id="age">
+                    <h2>Thirteen and older</h2>
+                    <p>The U.S. App Store page rates Lure Lord: Trap Dungeon 13+, for frequent cartoon or fantasy violence and weapons. The game is a dungeon of spikes, fire, and raiding heroes. It is not made for children under 13, and it does not ask a child for a name, a birth date, a school, or a parent’s email.</p>
+                    <p>If you believe a child under 13 sent a result to the leaderboard, delete the app from the device and write through the App Store product page. Because that result is not linked to an identity, a name by itself may not find a row. Screen Time and Family Sharing are Apple’s controls for what a younger player can install.</p>
+                </section>
+
+                <section class="slab" id="keep">
+                    <h2>How long the gold sits there</h2>
+                    <p>Progress and settings in the app remain on the device until you delete Lure Lord or the system clears that app’s local data. This version does not describe a cloud save tied to an account. An Apple backup of the device may still include the local container. That backup is Apple’s, and the publisher does not read it.</p>
+                    <p>A leaderboard result, if one was sent, is kept so the board can be shown. The privacy label does not publish a number of days, and this notice does not invent one. Deleting the app removes the on-device raid. It does not, by itself, erase an Apple backup, an App Store record, or a board row that was never tied to your name.</p>
+                </section>
+
+                <section class="slab" id="pages">
+                    <h2>These pages are not a raid</h2>
+                    <p>The introduction and this notice are static files. There is no account form, no comment box, and no script that uploads gold, a dungeon, or a score. Reading them in a browser does not submit a run.</p>
+                    <p>The server that delivers the files may keep ordinary connection logs, such as a request time and a browser type. Those logs describe a page view. The game does not post your board to this website. The app’s store text is in English. So is this notice.</p>
+                </section>
+
+                <section class="slab violet" id="ask">
+                    <h2>If you need a door</h2>
+                    <p>Access, correction, and deletion rights apply to personal data a publisher actually holds. A score that cannot be matched to a person may not be personal data. The raid on your phone is removed by deleting the app. This page does not claim a legal basis for advertising or for an account profile, because version 1.0.0 is not described as keeping either. Where a law still asks why a leaderboard row or a server log exists, the reason is the feature you used: showing the board, or delivering this page. It is not a profile prepared for sale.</p>
+                    <p>Write through the App Store product page for <a href="https://apps.apple.com/us/app/lure-lord-trap-dungeon/id6846430452?uo=4">Lure Lord: Trap Dungeon</a>. If you want a board result considered, include the score and about when you sent it. Do not include an Apple ID password. The game has no publisher password to reset.</p>
+                </section>
+
+                <section class="slab" id="changes">
+                    <h2>When the dungeon is rebuilt</h2>
+                    <p>This notice is dated 14 December 2026 and describes version 1.0.0. If a later version links play to an account, adds advertising, or collects categories the current label does not list, this page will be replaced and the date will move with it.</p>
+                </section>
+
+                <div class="endcap">
+                    <a class="back" href="index.html">Back to the lair</a>
+                    <a class="store" href="https://apps.apple.com/us/app/lure-lord-trap-dungeon/id6846430452?uo=4" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="trim" aria-hidden="true"></div>
+    <footer>
+        <span>Lure Lord: Trap Dungeon</span>
+        <span>© LOOWZ</span>
+        <a href="index.html">Overview</a>
+    </footer>
+</body>
+</html>
